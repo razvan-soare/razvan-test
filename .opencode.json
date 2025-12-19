@@ -1,0 +1,9 @@
+{
+  "permission": {
+    "edit": "grant",
+    "bash": "grant",
+    "webfetch": "grant",
+    "external_directory": "grant",
+    "doom_loop": "grant"
+  }
+}
